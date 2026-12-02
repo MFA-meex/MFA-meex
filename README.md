@@ -10,7 +10,7 @@ KQL Detections • Cloud Security • Identity Security • AI Security
 ---
 
 ## About Me
-Information Security Analyst with 3+ years of experience securing Microsoft environments, specializing in cloud security
+Information Security Analyst with experience securing Microsoft environments, specializing in cloud security
 and security operations. Skilled in Azure, Entra ID, Defender XDR, Microsoft Sentinel, and KQL, with experience in threat
 detection, identity security, incident response, and cloud security management.
 
